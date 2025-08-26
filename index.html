@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menú con Hover Correcto y Acordeón Funcional</title>
+    <!-- Importación de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+    <!-- Importación de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- ########### SECCIÓN NAVEGACIÓN ########### -->
+    <nav class="nav-container bg-[#43BCCD] p-4 rounded-lg w-full">
+        <div class="flex flex-wrap justify-center">
+            <button class="tab-button text-white px-4 py-2 m-1 rounded-lg font-semibold bg-[#43BCCD]" data-tab="curso">
+                <i class="fas fa-home mr-2"></i> Presentación
+            </button>
+            <button class="tab-button text-white px-4 py-2 m-1 rounded-lg font-semibold bg-[#662E9B]"
+                data-tab="configuracion">
+                <i class="fas fa-cog mr-2"></i> Desarrollo
+            </button>
+            <button class="tab-button text-white px-4 py-2 m-1 rounded-lg font-semibold bg-[#EA3546]"
+                data-tab="actividades">
+                <i class="fas fa-users mr-2"></i> Actividades
+            </button>
+            <button class="tab-button text-white px-4 py-2 m-1 rounded-lg font-semibold bg-[#F86624]"
+                data-tab="calificaciones">
+                <i class="fas fa-graduation-cap mr-2"></i> Grabaciones
+            </button>
+        </div>
+    </nav>
+
+    <!-- ########### SECCIÓN CONTENIDO PRINCIPAL ########### -->
+    <div id="content-container" class="mt-8 w-full">
+        <!-- ########### SECCIÓN PRESENTACIÓN (CURSO) ########### -->
+        <div id="curso-content" class="tab-content flex flex-col sm:flex-row w-full gap-6 bg-[#43BCCD] p-6 rounded-lg">
+            <!-- Columna izquierda: Título, texto y video -->
+            <div class="w-full sm:w-1/2">
+                <h2 class="text-3xl font-bold text-white">EXPRESIÓN EN PÚBLICO Y MANEJO DE ESCENARIOS</h2>
+                <p class="mt-2 text-white">
+                    Espacio académico que fortalece la comunicación verbal y no verbal mediante técnicas de expresión, fluidez oral y manejo escénico.
+                </p>
+                <!-- Video responsive y más grande -->
+                <div class="mt-4 aspect-w-16 aspect-h-9">
+                    <iframe class="w-full h-64 sm:h-96 rounded-lg"
+                      src="https://www.youtube.com/embed/riVELBPsObY" title="YouTube video player"
+                      frameborder="0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  </div>
+            </div>
+
+           
+        
+            <!-- Columna derecha: Acordeones y cards -->
+            <div class="w-full sm:w-1/2 space-y-4">
+                <!-- Acordeón: Objetivos de aprendizaje -->
+                <div class="accordion-item bg-white text-gray-800 p-4 rounded-lg cursor-pointer transition-all duration-300">
+                    <!-- Encabezado del acordeón con ícono de rayo titilante -->
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-xl font-semibold text-[#F86624] flex items-center">
+                            <i class="fas fa-bolt mr-2 text-xl animate-pulse"></i> Objetivos de aprendizaje
+                        </h3>
+                        <!-- Botón indicador de acordeón -->
+                        <button class="w-8 h-8 flex items-center justify-center rounded-full bg-[#F86624] text-white shadow-md hover:bg-[#e75b1e] transition-all duration-300">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                
+                    <!-- Contenido desplegable del acordeón -->
+                    <div class="accordion-content hidden mt-2 flex flex-col sm:flex-row gap-4">
+                
+                        <!-- Texto -->
+                        <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+                            Potenciar la expresión oral y corporal para el manejo escénico, favoreciendo la comunicación efectiva en contextos educativos, recreativos y comunitarios.
+                        </p>
+                    </div>
+                </div>
+        
+                <!-- Acordeón: Resultado de aprendizaje -->
+                <div class="accordion-item bg-white text-gray-800 p-4 rounded-lg cursor-pointer transition-all duration-300">
+                    <!-- Encabezado del acordeón con ícono de rayo titilante -->
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-xl font-semibold text-[#662E9B] flex items-center">
+                            <i class="fas fa-bolt mr-2 text-xl animate-pulse"></i> Resultado de aprendizaje
+                        </h3>
+                        <!-- Botón indicador de acordeón -->
+                        <button class="w-8 h-8 flex items-center justify-center rounded-full bg-[#662E9B] text-white shadow-md hover:bg-[#5a2585] transition-all duration-300">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                
+                    <!-- Contenido desplegable del acordeón -->
+                    <div class="accordion-content hidden mt-2 flex flex-col sm:flex-row gap-4">
+                
+                        <!-- Texto -->
+                        <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+                            Los estudiantes desarrollarán habilidades expresivas, vocales y corporales para comunicarse eficazmente en distintos escenarios, aplicando técnicas de oratoria, postura y narración oral.
+                        </p>
+                    </div>
+                </div>
+        
+                <!-- Cards: Actitud, Destreza, Habilidad -->
+                <div class="w-full"> <!-- Aumenté el margen superior a mt-12 -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6">
+                        <!-- Caja 1: Actitud -->
+                        <div class=" mt-8 relative bg-[#F86624] p-4 rounded-lg shadow-lg text-center transition-transform duration-300 hover:scale-105">
+                            <!-- Imagen en círculo superpuesta (más grande) -->
+                            <div class="absolute -top-10 left-1/2 transform -translate-x-1/2 w-24 h-24 bg-white rounded-full border-4 border-[#F86624] shadow-md overflow-hidden">
+                                <img src="https://i.ibb.co/QFJL0RXV/2149908696.jpg" alt="Profile Image" class="w-full h-full object-cover">
+                            </div>
+                            <div class="pt-12">
+                                <h3 class="text-md font-bold text-white">ACTITUD</h3>
+                                <div class="mt-1">
+                                    <p class="text-white text-xs text-left">
+                                        Se espera que los estudiantes adopten una actitud abierta, participativa y reflexiva, explorando la creatividad y la confianza en su expresión personal, respetando la diversidad y utilizando la comunicación como herramienta de interacción social y pedagógica.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+        
+                        <!-- Caja 2: Destreza -->
+                        <div class=" mt-8 relative bg-[#EA3546] p-4 rounded-lg shadow-lg text-center transition-transform duration-300 hover:scale-105">
+                            <!-- Imagen en círculo superpuesta (más grande) -->
+                            <div class="absolute -top-10 left-1/2 transform -translate-x-1/2 w-24 h-24 bg-white rounded-full border-4 border-[#EA3546] shadow-md overflow-hidden">
+                                <img src="https://i.ibb.co/RTqmTDx2/109580.jpg" alt="Profile Image" class="w-full h-full object-cover">
+                            </div>
+                            <div class="pt-12">
+                                <h3 class="text-md font-bold text-white">DESTREZA</h3>
+                                <div class="mt-1">
+                                    <p class="text-white text-xs text-left">
+                                        Los estudiantes fortalecerán la proyección vocal, el uso adecuado del lenguaje no verbal y la improvisación escénica, mejorando su capacidad de interactuar en distintos contextos con claridad, seguridad y creatividad.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+        
+                        <!-- Caja 3: Habilidad -->
+                        <div class=" mt-8 relative bg-[#662E9B] p-4 rounded-lg shadow-lg text-center transition-transform duration-300 hover:scale-105">
+                            <!-- Imagen en círculo superpuesta (más grande) -->
+                            <div class="absolute -top-10 left-1/2 transform -translate-x-1/2 w-24 h-24 bg-white rounded-full border-4 border-[#662E9B] shadow-md overflow-hidden">
+                                <img src="https://i.ibb.co/YBx31vyd/143051.jpg" alt="Profile Image" class="w-full h-full object-cover">
+                            </div>
+                            <div class="pt-12">
+                                <h3 class="text-md font-bold text-white">HABILIDAD</h3>
+                                <div class="mt-1">
+                                    <p class="text-white text-xs text-left">
+                                        Desarrollarán la habilidad de estructurar discursos claros y efectivos, manejar la entonación y la postura corporal, y aplicar estrategias narrativas para impactar audiencias en diferentes escenarios educativos y recreativos.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+        
+                        <!-- Caja 4: Construcción -->
+                        <div class=" mt-8 relative bg-[#FF6F61] p-4 rounded-lg shadow-lg text-center transition-transform duration-300 hover:scale-105">
+                            <!-- Imagen en círculo superpuesta (más grande) -->
+                            <div class="absolute -top-10 left-1/2 transform -translate-x-1/2 w-24 h-24 bg-white rounded-full border-4 border-[#FF6F61] shadow-md overflow-hidden">
+                                <img src="https://i.ibb.co/wZ32SLrt/137190.jpg" alt="Profile Image" class="w-full h-full object-cover">
+                            </div>
+                            <div class="pt-12">
+                                <h3 class="text-md font-bold text-white">CONSTRUCCIÓN</h3>
+                                <div class="mt-1">
+                                    <p class="text-white text-xs text-left">
+                                        Diseñar una intervención escénica que refleje la importancia del lenguaje verbal y no verbal en la comunicación, utilizando recursos teatrales y elementos expresivos aprendidos en clase.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ########### SECCIÓN MÓDULOS (CONFIGURACIÓN) ########### -->
+        <div id="configuracion-content" class="tab-content hidden w-full gap-6 bg-[#662E9B] p-6 rounded-lg">
+
+
+            <!-- Contenedor principal: Video a la izquierda y momentos a la derecha -->
+            <div class="flex flex-col sm:flex-row gap-6 mt-6">
+                <!-- Columna izquierda: Título, texto y video -->
+                <div class="w-full sm:w-1/2">
+                    <h2 class="text-3xl font-bold text-white">SECUENCIA DIDÁCTICA</h2>
+                    <p class="mt-2 text-white">
+                        El curso fortalece la comunicación verbal y no verbal mediante dinámicas, técnicas vocales y escénicas. Inicia con ejercicios básicos, avanza con prácticas expresivas, manejo corporal y retroalimentación, y culmina con una presentación final. Se promueve la reflexión, seguridad escénica y aplicación en contextos educativos, recreativos y profesionales.
+                    </p>
+                    <!-- Video responsive y más grande -->
+                    <div class="mt-4 aspect-w-16 aspect-h-9">
+                        <iframe class="w-full h-64 sm:h-96 rounded-lg"
+                          src="https://www.youtube.com/embed/Kuk6fom_Mno"
+                          title="YouTube video player" frameborder="0"
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                      </div>
+                </div>
+
+                <!-- Columna derecha: Momentos (desplegables) -->
+                <div class="w-full sm:w-1/2 space-y-4">
+                    <!-- Desplegable 1: Momentos Inicial -->
+                    <div class="accordion-item bg-white text-gray-800 p-6 rounded-lg shadow-lg hover:shadow-2xl transition-all duration-300 cursor-pointer border border-gray-200 relative overflow-hidden flex items-center">
+                        <!-- Contenedor del contenido -->
+                        <div class="flex-1">
+                            <!-- Encabezado con icono de rayo titilante -->
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-xl font-semibold text-[#F9C80E] flex items-center">
+                                    <i class="fas fa-bolt mr-3 text-2xl animate-pulse"></i> Momentos 1: Inicial
+                                </h3>
+                                <!-- Botón indicador de acordeón -->
+                                <button class="w-8 h-8 flex items-center justify-center rounded-full bg-[#F9C80E] text-white shadow-md hover:bg-[#e6b80d] transition-all duration-300">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                    
+                            <!-- Contenido desplegable con efecto animado -->
+                            <div class="accordion-content hidden mt-4 transition-all duration-500 ease-in-out">
+                                <!-- Contenedor para imagen y texto -->
+                                <div class="flex items-start gap-6">
+                                    <!-- Imagen redonda -->
+                                    <div class="w-24 h-24 flex-shrink-0 rounded-full overflow-hidden border-2 border-[#F9C80E]">
+                                        <img src="https://i.ibb.co/RTqmTDx2/109580.jpg" class="w-full h-full object-cover">
+                                    </div>
+                    
+                                    <!-- Texto con mejor formato -->
+                                    <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+                                        El curso comenzará con una introducción a la importancia de la expresión en público, destacando cómo el lenguaje verbal y no verbal impactan en la comunicación. Se realizarán dinámicas de presentación y ejercicios básicos de expresión corporal y vocal para diagnosticar el nivel inicial de cada estudiante. Se explorarán conceptos clave como la fluidez verbal, la entonación, la postura y el manejo de la voz, estableciendo un ambiente de confianza y experimentación. A través de ejemplos prácticos y material audiovisual, se analizarán discursos efectivos y errores comunes en la comunicación escénica, preparando a los estudiantes para adentrarse en el desarrollo de sus habilidades expresivas con mayor seguridad y conciencia.                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    <!-- Desplegable 2: Elementos de desarrollo -->
+                    <div class="accordion-item bg-white text-gray-800 p-6 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 cursor-pointer border border-gray-200">
+                        <!-- Título con ícono de rayo titilante -->
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-semibold text-[#2E86AB] flex items-center">
+                                <i class="fas fa-bolt mr-3 text-2xl animate-pulse"></i> Momentos 2: Central
+                            </h3>
+                            <!-- Botón indicador de acordeón -->
+                            <button class="w-8 h-8 flex items-center justify-center rounded-full bg-[#2E86AB] text-white shadow-md hover:bg-[#1f6a8a] transition-all duration-300">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                    
+                        <!-- Contenido desplegable -->
+                        <div class="accordion-content hidden mt-4 flex flex-col sm:flex-row items-center sm:items-start gap-6">
+                            <!-- Imagen circular con borde -->
+                            <div class="w-32 h-32 sm:w-24 sm:h-24 rounded-full overflow-hidden border-4 border-[#2E86AB] shadow-md">
+                                <img src="https://i.ibb.co/QFJL0RXV/2149908696.jpg" class="w-full h-full object-cover" alt="Imagen circular" />
+                            </div>
+                    
+                            <!-- Texto con mejor formato -->
+                            <div class="flex-1">
+                                <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+                                    Durante el desarrollo del curso, se abordarán estrategias avanzadas de expresión oral, lenguaje corporal y manejo de escenarios a través de actividades prácticas como improvisaciones, juegos de rol y ejercicios de narración oral. Se trabajará la técnica vocal con énfasis en la impostación y resonancia, así como la postura y el uso del espacio escénico. También se explorarán herramientas para controlar el miedo escénico y mejorar la seguridad al hablar en público. Se promoverán espacios de retroalimentación individual y grupal, fomentando la reflexión sobre el impacto de la comunicación en diferentes contextos. Cada estudiante preparará una intervención oral en la que aplique los conocimientos adquiridos.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Desplegable 3: Elementos de cierre -->
+                    <div class="accordion-item bg-white text-gray-800 p-6 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 cursor-pointer border border-gray-200">
+                        <!-- Título con ícono de rayo titilante -->
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-semibold text-[#EA3546] flex items-center">
+                                <i class="fas fa-bolt mr-3 text-2xl animate-pulse"></i> Momentos 3: Conclusiones
+                            </h3>
+                            <!-- Botón indicador de acordeón -->
+                            <button class="w-8 h-8 flex items-center justify-center rounded-full bg-[#EA3546] text-white shadow-md hover:bg-[#d32f3f] transition-all duration-300">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                    
+                        <!-- Contenido desplegable -->
+                        <div class="accordion-content hidden mt-4 flex flex-col sm:flex-row items-center sm:items-start gap-6">
+                            <!-- Imagen circular con borde -->
+                            <div class="w-32 h-32 sm:w-24 sm:h-24 rounded-full overflow-hidden border-4 border-[#EA3546] shadow-md">
+                                <img src="https://i.ibb.co/wZ32SLrt/137190.jpg" class="w-full h-full object-cover" alt="Imagen circular" />
+                            </div>
+                    
+                            <!-- Texto con mejor formato -->
+                            <div class="flex-1">
+                                <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+                                    El cierre del curso incluirá una presentación final donde cada estudiante demostrará los avances logrados en su expresión oral y escénica, aplicando las técnicas aprendidas. Se realizarán sesiones de retroalimentación, destacando logros individuales y áreas de mejora. Además, se analizará la evolución de cada participante a lo largo del curso mediante autoevaluaciones y observaciones de sus presentaciones. Se fomentará la reflexión sobre la importancia del manejo de la voz y el cuerpo en la comunicación efectiva, así como su aplicación en ámbitos educativos, recreativos y profesionales. Finalmente, se entregarán recomendaciones personalizadas para continuar fortaleciendo las habilidades expresivas más allá del curso.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="w-full mt-8">
+                        <h3 class="text-3xl font-bold text-white mb-8 text-center">Sesiones del Módulo</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <!-- 2 columnas en tablets y pantallas grandes -->
+                            <!-- Tarjeta 1: Sesión virtual -->
+                            <div
+                                class="bg-gradient-to-r from-[#F9C80E] to-[#FF9F1C] p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 hover:shadow-2xl cursor-pointer">
+                                <!-- Imagen que ocupa el 100% del ancho -->
+                                <div class="w-full h-48 overflow-hidden rounded-lg mb-4">
+                                    <img src="https://i.ibb.co/j90Qx642/2149374772.jpg"
+                                        class="w-full h-full object-cover" alt="Sesión Virtual" />
+                                </div>
+
+                                <!-- Contenido de la tarjeta -->
+                                <div class="flex flex-col items-center text-center">
+                                    <!-- Título y detalles -->
+                                    <h4 class="text-xl font-semibold text-[#662E9B] mb-2">Sesión Virtual 1</h4>
+                                    <p class="text-gray-700 mb-2"><strong>Fecha:</strong> -/-/-</p>
+                                    <p class="text-gray-700 mb-4"><strong>Hora:</strong> -</p>
+
+                                    <!-- Botón de acción -->
+                                    <a href="https://meet.google.com/abc-xyz"
+                                        class="bg-[#662E9B] text-white px-6 py-2 rounded-lg hover:bg-[#4B1E6E] transition-colors duration-300"
+                                        target="_blank">
+                                        Unirse a la sesión
+                                    </a>
+                                </div>
+                            </div>
+
+
+                            <!-- Tarjeta 2: Sesión virtual -->
+                            <div
+                                class="bg-gradient-to-r from-[#43BCCD] to-[#2E9BAA] p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 hover:shadow-2xl cursor-pointer">
+                                <!-- Imagen que ocupa el 100% del ancho -->
+                                <div class="w-full h-48 overflow-hidden rounded-lg mb-4">
+                                    <img src="https://i.ibb.co/j90Qx642/2149374772.jpg"
+                                        class="w-full h-full object-cover" alt="Sesión Virtual" />
+                                </div>
+
+                                <!-- Contenido de la tarjeta -->
+                                <div class="flex flex-col items-center text-center">
+                                    <!-- Título y detalles -->
+                                    <h4 class="text-xl font-semibold text-white mb-2">Sesión Virtual 2</h4>
+                                    <p class="text-gray-100 mb-2"><strong>Fecha:</strong> -/-/-</p>
+                                    <p class="text-gray-100 mb-4"><strong>Hora:</strong> - </p>
+
+                                    <!-- Botón de acción -->
+                                    <a href="https://meet.google.com/abc-xyz"
+                                        class="bg-white text-[#43BCCD] px-6 py-2 rounded-lg hover:bg-gray-100 transition-colors duration-300"
+                                        target="_blank">
+                                        Unirse a la sesión
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Tarjeta 3: Sesión virtual -->
+                            <div
+                                class="bg-gradient-to-r from-[#FF6B6B] to-[#FF9F1C] p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 hover:shadow-2xl cursor-pointer">
+                                <!-- Imagen que ocupa el 100% del ancho -->
+                                <div class="w-full h-48 overflow-hidden rounded-lg mb-4">
+                                    <img src="https://i.ibb.co/j90Qx642/2149374772.jpg"
+                                        class="w-full h-full object-cover" alt="Sesión Virtual" />
+                                </div>
+
+                                <!-- Contenido de la tarjeta -->
+                                <div class="flex flex-col items-center text-center">
+                                    <!-- Título y detalles -->
+                                    <h4 class="text-xl font-semibold text-white mb-2">Sesión Virtual 3</h4>
+                                    <p class="text-gray-100 mb-2"><strong>Fecha:</strong> -/-/-</p>
+                                    <p class="text-gray-100 mb-4"><strong>Hora:</strong>-</p>
+
+                                    <!-- Botón de acción -->
+                                    <a href="https://meet.google.com/abc-xyz"
+                                        class="bg-white text-[#FF6B6B] px-6 py-2 rounded-lg hover:bg-gray-100 transition-colors duration-300"
+                                        target="_blank">
+                                        Unirse a la sesión
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Tarjeta 4: Sesión presencial -->
+                            <div
+                                class="bg-gradient-to-r from-[#8E44AD] to-[#6C3483] p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 hover:shadow-2xl cursor-pointer">
+                                <!-- Imagen que ocupa el 100% del ancho -->
+                                <div class="w-full h-48 overflow-hidden rounded-lg mb-4">
+                                    <img src="https://i.ibb.co/JFjb9mxY/2149502783.jpg"
+                                        class="w-full h-full object-cover" alt="Sesión Presencial" />
+                                </div>
+
+                                <!-- Contenido de la tarjeta -->
+                                <div class="flex flex-col items-center text-center">
+                                    <!-- Título y detalles -->
+                                    <h4 class="text-xl font-semibold text-white mb-2">Sesión Presencial</h4>
+                                    <p class="text-gray-100 mb-2"><strong>Fecha:</strong> 5/04/2025</p>
+                                    <p class="text-gray-100 mb-2"><strong>Hora:</strong> 7:00 AM</p>
+                                    <p class="text-gray-100 mb-4"><strong>Lugar:</strong> Aula</p>
+
+                                    <!-- Botón de acción -->
+                                    <a href="#"
+                                        class="bg-white text-[#8E44AD] px-6 py-2 rounded-lg hover:bg-gray-100 transition-colors duration-300">
+                                        Ver detalles
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ########### SECCIÓN ACTIVIDADES ########### -->
+        <div id="actividades-content" class="tab-content hidden flex flex-col w-full gap-6 bg-[#79f7b8] p-6 rounded-lg">
+            <!-- Contenedor principal: Actividades -->
+            <div class="flex flex-col sm:flex-row w-full gap-6">
+                <!-- Columna izquierda: Actividades principales -->
+                <div class="w-full sm:w-1/2">
+                    <h2 class="text-3xl font-bold text-white"><i class="fas fa-users mr-2"></i> Actividades</h2>
+                    <p class="mt-2 text-white">
+                        En esta sección encontrarás todas las actividades programadas para el curso. Estas actividades
+                        están diseñadas para ayudarte a reforzar los conceptos aprendidos, fomentar la participación y
+                        evaluar tu progreso. Asegúrate de revisar las fechas y plazos para cada actividad.
+                    </p>
+
+                    <!-- Instrucciones (en una tarjeta con fondo de la paleta) -->
+                    <div class="mt-6 bg-white p-6 rounded-lg shadow-lg">
+                        <h3 class="text-xl font-semibold text-[#828282]"><i class="fas fa-info-circle mr-2"></i>
+                            Instrucciones</h3>
+                        <p class="mt-2 text-[#828282]">
+                            Para participar en las actividades del curso, sigue estos pasos:
+                        </p>
+                        <ol class="list-decimal list-inside mt-2 text-[#828282] space-y-2">
+                            <li><strong><i class="fas fa-calendar-alt mr-2"></i> Revisa las fechas y plazos</strong>:
+                                Cada actividad tiene una fecha de inicio y una fecha límite. Asegúrate de completar las
+                                actividades dentro del plazo establecido.</li>
+                            <li><strong><i class="fas fa-question-circle mr-2"></i> Accede a los cuestionarios y
+                                    foros</strong>: Los cuestionarios y foros están disponibles en esta sección. Haz
+                                clic en la actividad correspondiente para acceder a ella.</li>
+                            <li><strong><i class="fas fa-comments mr-2"></i> Participa activamente</strong>: En los
+                                foros, comparte tus ideas, resuelve dudas y colabora con tus compañeros. La
+                                participación activa es clave para el aprendizaje.</li>
+                            <li><strong><i class="fas fa-question mr-2"></i> Consulta las dudas</strong>: Si tienes
+                                alguna duda sobre las actividades, no dudes en consultar en el foro o contactar al
+                                instructor del curso.</li>
+                        </ol>
+                        <p class="mt-4 text-[#662E9B]">
+                            Recuerda que tu participación en las actividades es fundamental para tu progreso en el
+                            curso. ¡No dejes pasar la oportunidad de aprender y compartir!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Columna derecha: Actividades (cuestionarios, foros, etc.) -->
+                <div class="w-full sm:w-1/2 space-y-4">
+                    <!-- Cuestionario -->
+                    <div class="accordion-item bg-[#43BCCD] text-white rounded-lg cursor-pointer transition-all duration-300 shadow-lg hover:shadow-2xl hover:bg-[#3aa9b9] border-l-4 border-[#F9C80E]">
+                        <!-- Encabezado del acordeón -->
+                        <div class="flex justify-between items-center p-4">
+                            <h3 class="text-lg font-semibold flex items-center">
+                                <i class="fas fa-lightbulb mr-2 text-xl animate-pulse"></i> Cuestionario
+                            </h3>
+                            <!-- Botón indicador de acordeón -->
+                            <button class="w-8 h-8 flex items-center justify-center rounded-full bg-[#F9C80E] text-white shadow-md hover:bg-[#e6b80d] transition-all duration-300">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                    
+                        <!-- Contenido desplegable -->
+                        <div class="accordion-content hidden mt-2 p-4 border-t border-[#F9C80E]">
+                            <!-- Contenedor para imagen y texto -->
+                            <div class="flex flex-col md:flex-row gap-6">
+                                <!-- Imagen (solo visible al desplegar) -->
+                                <div class="w-full md:w-1/4 h-32 md:h-auto">
+                                    <img src="https://i.ibb.co/21v7Wm1B/90470728-10009656.jpg" class="w-full h-full object-cover rounded-lg" alt="Cuestionario">
+                                </div>
+                    
+                                <!-- Texto y detalles -->
+                                <div class="flex-1">
+                                    <p class="text-sm text-white">
+                                        Este cuestionario tiene como finalidad fortalecer tu comprensión sobre los fundamentos de la <strong>expresión en público y el manejo de escenarios</strong>. A través de preguntas reflexivas, podrás identificar técnicas clave de comunicación verbal y no verbal, así como reconocer elementos esenciales que contribuyen a una presentación escénica efectiva, consciente y segura.
+                                      </p>
+                                    <p class="mt-2 text-sm">
+                                        <strong><i class="fas fa-calendar-alt mr-2"></i> Fecha límite:</strong> 25/05/2025
+                                    </p>
+                                    <a href="#" class="text-[#F9C80E] hover:underline mt-2 block text-sm">
+                                        <i class="fas fa-play-circle mr-2"></i> Iniciar cuestionario
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <!-- Foro -->
+                    <div class="accordion-item bg-[#662E9B] text-white rounded-lg cursor-pointer transition-all duration-300 shadow-lg hover:shadow-2xl hover:bg-[#5a2585] border-l-4 border-[#43BCCD]">
+                        <!-- Encabezado del acordeón -->
+                        <div class="flex justify-between items-center p-4">
+                            <h3 class="text-lg font-semibold flex items-center">
+                                <i class="fas fa-comments mr-2 text-xl animate-pulse"></i> Foro
+                            </h3>
+                            <!-- Botón indicador de acordeón -->
+                            <button class="w-8 h-8 flex items-center justify-center rounded-full bg-[#43BCCD] text-white shadow-md hover:bg-[#3aa9b9] transition-all duration-300">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                    
+                        <!-- Contenido desplegable -->
+                        <div class="accordion-content hidden mt-2 p-4 border-t border-[#43BCCD]">
+                            <!-- Contenedor para imagen y texto -->
+                            <div class="flex flex-col md:flex-row gap-6">
+                                <!-- Imagen (solo visible al desplegar) -->
+                                <div class="w-full md:w-1/4 h-32 md:h-auto">
+                                    <img src="https://i.ibb.co/21QnLGHG/9793483-4264704.jpg" class="w-full h-full object-cover rounded-lg" alt="Foro de Discusión">
+                                </div>
+                    
+                                <!-- Texto y detalles -->
+                                <div class="flex-1 text-white">
+                                    <p class="text-sm">
+                                      💬 <strong>¿Qué retos enfrentas al hablar en público?</strong><br>
+                                      Reflexiona sobre los desafíos personales al comunicarte oralmente en escenarios formales. ¿Cómo pueden las técnicas de expresión verbal y corporal ayudarte a mejorar tu seguridad, claridad y conexión con el público?
+                                    </p>
+                                  
+                                    <p class="mt-3 text-sm">
+                                      <strong><i class="fas fa-bookmark mr-2 text-white"></i> Tema actual del foro:</strong><br>
+                                      <span class="italic">"Problematización de premisas, prácticas y narrativas en la expresión pública"</span>
+                                    </p>
+                                  
+                                    <a href="#" class="text-white underline hover:text-[#F9C80E] mt-3 block text-sm font-semibold transition-colors duration-300">
+                                      <i class="fas fa-sign-in-alt mr-2"></i> Participar en el foro
+                                    </a>
+                                  </div>
+                                  
+                            </div>
+                        </div>
+                    </div>
+                
+                    <!-- Actividad -->
+                    <div class="accordion-item bg-[#F86624] text-white rounded-lg cursor-pointer transition-all duration-300 shadow-lg hover:shadow-2xl hover:bg-[#e05a1f] border-l-4 border-[#662E9B]">
+                        <!-- Encabezado del acordeón -->
+                        <div class="flex justify-between items-center p-4">
+                            <h3 class="text-lg font-semibold flex items-center">
+                                <i class="fas fa-tasks mr-2 text-xl animate-pulse"></i> Actividad
+                            </h3>
+                            <!-- Botón indicador de acordeón -->
+                            <button class="w-8 h-8 flex items-center justify-center rounded-full bg-[#662E9B] text-white shadow-md hover:bg-[#5a2585] transition-all duration-300">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                    
+                        <!-- Contenido desplegable -->
+                        <div class="accordion-content hidden mt-2 p-4 border-t border-[#662E9B]">
+                            <!-- Contenedor para imagen y texto -->
+                            <div class="flex flex-col md:flex-row gap-6">
+                                <!-- Imagen (solo visible al desplegar) -->
+                                <div class="w-full md:w-1/4 h-32 md:h-auto">
+                                    <img src="https://i.ibb.co/9993FXW6/38321975-8614928.jpg" class="w-full h-full object-cover rounded-lg" alt="Tarea 1">
+                                </div>
+                        
+                                <!-- Texto y detalles -->
+                                <div class="flex-1">
+                                    <p class="text-sm text-white">
+                                      <strong>ACTIVIDAD PARA EVALUACIÓN. EXPRESIÓN EN PÚBLICO Y MANEJO DE ESCENARIOS.</strong><br>
+                                      🎤 Realiza una presentación <strong>en formato video</strong> oral en la que combines técnicas de narración, postura corporal y proyección vocal, utilizando un texto de tu elección para desarrollar un discurso con impacto.
+                                    </p>
+                                  
+                                    <p class="mt-2 text-sm text-white">
+                                      <strong><i class="fas fa-calendar-alt mr-2"></i>Fecha límite:</strong>31 de mayo a las 23:59
+                                    </p>
+                                  
+                                    <a href="#" class="text-white hover:underline mt-2 block text-sm font-semibold">
+                                      <i class="fas fa-info-circle mr-2"></i> Ver detalles
+                                    </a>
+                                  </div>
+                                  
+                            </div>
+                        </div>
+                        
+                    </div>
+                
+                    <!-- Recursos adicionales -->
+                    <div class="accordion-item bg-[#F9C80E] text-white rounded-lg cursor-pointer transition-all duration-300 shadow-lg hover:shadow-2xl hover:bg-[#e6b80d] border-l-4 border-[#F86624]">
+                        <!-- Encabezado del acordeón -->
+                        <div class="flex justify-between items-center p-4">
+                            <h3 class="text-lg font-semibold flex items-center">
+                                <i class="fas fa-lightbulb mr-2 text-xl animate-pulse"></i> Recursos
+                            </h3>
+                            <!-- Botón indicador de acordeón -->
+                            <button class="w-8 h-8 flex items-center justify-center rounded-full bg-[#F86624] text-white shadow-md hover:bg-[#e75b1e] transition-all duration-300">
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                        </div>
+                    
+                        <!-- Contenido desplegable -->
+                        <div class="accordion-content hidden mt-2 p-4 border-t border-[#F86624]">
+                            <!-- Contenedor para imagen y texto -->
+                            <div class="flex flex-col md:flex-row gap-6">
+                                <!-- Imagen (solo visible al desplegar) -->
+                                <div class="w-full md:w-1/4 h-32 md:h-auto">
+                                    <img src="https://i.ibb.co/tTS5kFsd/10733823-4505786.jpg" class="w-full h-full object-cover rounded-lg" alt="Recursos Adicionales">
+                                </div>
+                    
+                                <!-- Texto y detalles -->
+                                <div class="flex-1">
+                                    <p class="text-sm mb-4">
+                                        En esta sección encontrarás materiales complementarios para profundizar en los temas
+                                        del curso. Estos recursos incluyen videos y enlaces a sitios web
+                                        recomendados.
+                                    </p>
+                    
+                                    <!-- Contenedor para los videos de YouTube -->
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+                                        <!-- VIDEO CARDS -->
+                                        <div class="bg-white p-3 rounded-lg shadow-md">
+                                          <iframe class="w-full h-48 rounded-lg"
+                                            src="https://www.youtube.com/embed/riVELBPsObY"
+                                            title="Video 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                          </iframe>
+                                        </div>
+                                      
+                                        <div class="bg-white p-3 rounded-lg shadow-md">
+                                          <iframe class="w-full h-48 rounded-lg"
+                                            src="https://www.youtube.com/embed/Kuk6fom_Mno"
+                                            title="Video 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                          </iframe>
+                                        </div>
+                                      
+                                        <div class="bg-white p-3 rounded-lg shadow-md">
+                                          <iframe class="w-full h-48 rounded-lg"
+                                            src="https://www.youtube.com/embed/7yx7M0_kU1k"
+                                            title="Video 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                          </iframe>
+                                        </div>
+                                      
+                                        <div class="bg-white p-3 rounded-lg shadow-md">
+                                          <iframe class="w-full h-48 rounded-lg"
+                                            src="https://www.youtube.com/embed/kZO2UwwaDes"
+                                            title="Video 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                          </iframe>
+                                        </div>
+                                      
+                                        <div class="bg-white p-3 rounded-lg shadow-md">
+                                          <iframe class="w-full h-48 rounded-lg"
+                                            src="https://www.youtube.com/embed/-dOJoe2-1gg"
+                                            title="Video 5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                          </iframe>
+                                        </div>
+                                      
+                                        <div class="bg-white p-3 rounded-lg shadow-md">
+                                          <iframe class="w-full h-48 rounded-lg"
+                                            src="https://www.youtube.com/embed/8YgwyUUKt-Q"
+                                            title="Video 6" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                                          </iframe>
+                                        </div>
+                                      
+                                        <!-- LECTURAS -->
+                                        <div class="bg-white p-4 rounded-lg shadow-md">
+                                          <h3 class="text-sm font-semibold text-[#662E9B] mb-2">📚 Lecturas recomendadas (1)</h3>
+                                          <ul class="list-disc list-inside text-sm text-gray-700 space-y-1">
+                                            <li><a href="https://dialnet.unirioja.es/descarga/articulo/4892962.pdf" class="text-[#662E9B] hover:underline" target="_blank">Artículo en Dialnet</a></li>
+                                            <li><a href="https://cungraficos.weebly.com/uploads/5/0/0/7/5007473/rodarigianni-gramaticadelafantasiaintroduccionalartedeinventarhistorias.pdf" class="text-[#662E9B] hover:underline" target="_blank">Gramática de la fantasía – Rodari</a></li>
+                                            <li><a href="https://es.scribd.com/document/355672821/La-Importancia-de-Hablar-Mierda-n-Buenaventura" class="text-[#662E9B] hover:underline" target="_blank">La importancia de hablar</a></li>
+                                          </ul>
+                                        </div>
+                                      
+                                        <div class="bg-white p-4 rounded-lg shadow-md">
+                                          <h3 class="text-sm font-semibold text-[#662E9B] mb-2">📚 Lecturas recomendadas (2)</h3>
+                                          <ul class="list-disc list-inside text-sm text-gray-700 space-y-1">
+                                            <li><a href="https://dialnet.unirioja.es/servlet/libro?codigo=216808" class="text-[#662E9B] hover:underline" target="_blank">Libro en Dialnet</a></li>
+                                            <li><a href="https://www.academia.edu/11349222/La_expresi%C3%B3n_oral_VVAA_Barcelona_Ariel_2000" class="text-[#662E9B] hover:underline" target="_blank">La expresión oral – Ariel, 2000</a></li>
+                                          </ul>
+                                        </div>
+                                      
+                                        <!-- PRESENTACIONES -->
+                                        <div class="bg-white p-4 rounded-lg shadow-md">
+                                          <h3 class="text-sm font-semibold text-[#662E9B] mb-2">📊 Presentaciones (1)</h3>
+                                          <ul class="list-disc list-inside text-sm text-gray-700 space-y-1">
+                                            <li><a href="https://es.slideshare.net/slideshow/hablar-en-pblicopptx/253489508#2" class="text-[#662E9B] hover:underline" target="_blank">Hablar en público – SlideShare</a></li>
+                                            <li><a href="https://es.slideshare.net/slideshow/comunicacion-kinesica-1pdf/257443628?from_search=0" class="text-[#662E9B] hover:underline" target="_blank">Comunicación kinésica – SlideShare</a></li>
+                                          </ul>
+                                        </div>
+                                      
+                                        <div class="bg-white p-4 rounded-lg shadow-md">
+                                          <h3 class="text-sm font-semibold text-[#662E9B] mb-2">📊 Presentaciones (2)</h3>
+                                          <ul class="list-disc list-inside text-sm text-gray-700 space-y-1">
+                                            <li><a href="https://es.slideshare.net/BrendaGutierrez07/semitica-54234239?from_search=4#7" class="text-[#662E9B] hover:underline" target="_blank">Semiótica – SlideShare</a></li>
+                                          </ul>
+                                        </div>
+                                      
+                                      </div>
+                                      
+                                      
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cards de fechas (abajo del todo) -->
+            <div class="w-full mt-8">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <!-- Card 1: Fecha de inicio -->
+                    <div
+                        class="relative bg-[#43BCCD] p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 hover:shadow-2xl cursor-pointer text-center">
+                        <!-- Imagen en círculo superpuesta -->
+                        <div
+                            class="absolute -top-8 left-1/2 transform -translate-x-1/2 w-20 h-20 bg-white rounded-full border-4 border-[#43BCCD] shadow-md overflow-hidden">
+                            <img src="https://i.ibb.co/21QnLGHG/9793483-4264704.jpg" class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Contenido de la tarjeta -->
+                        <div class="pt-12">
+                            <h4 class="text-2xl font-semibold text-white flex items-center justify-center">
+                                <i class="fas fa-calendar-alt mr-2"></i> Fecha de Inicio
+                            </h4>
+                            <p class="mt-2 font-bold text-3xl text-white">-----</p>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Card 2: Fecha final -->
+                    <div
+                        class="relative bg-[#662E9B] p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 hover:shadow-2xl cursor-pointer text-center">
+                        <!-- Imagen en círculo superpuesta -->
+                        <div
+                            class="absolute -top-8 left-1/2 transform -translate-x-1/2 w-20 h-20 bg-white rounded-full border-4 border-[#662E9B] shadow-md overflow-hidden">
+                            <img src="https://i.ibb.co/tTS5kFsd/10733823-4505786.jpg"
+                                class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Contenido de la tarjeta -->
+                        <div class="pt-12">
+                            <h4 class="text-xl font-semibold text-white flex items-center justify-center">
+                                <i class="fas fa-calendar-alt mr-2"></i> Fecha Final
+                            </h4>
+                            <p class="mt-2 font-bold text-2xl text-white">-----</p>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Card 3: Fecha de evaluación -->
+                    <div
+                        class="relative bg-[#F86624] p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 hover:shadow-2xl cursor-pointer text-center">
+                        <!-- Imagen en círculo superpuesta -->
+                        <div
+                            class="absolute -top-8 left-1/2 transform -translate-x-1/2 w-20 h-20 bg-white rounded-full border-4 border-[#F86624] shadow-md overflow-hidden">
+                            <img src="https://i.ibb.co/21v7Wm1B/90470728-10009656.jpg"
+                                class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Contenido de la tarjeta -->
+                        <div class="pt-12">
+                            <h4 class="text-xl font-semibold text-white flex items-center justify-center">
+                                <i class="fas fa-calendar-alt mr-2"></i> Fecha de Evaluación
+                            </h4>
+                            <p class="mt-2 font-bold text-2xl text-white">-----</p>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+
+        <!-- ########### SECCIÓN GRABACIONES -->
+        <div id="calificaciones-content"
+            class="tab-content hidden flex flex-col w-full gap-6 bg-[#F86624] p-6 rounded-lg">
+            <!-- Título y descripción de la sección -->
+            <div class="w-full">
+                <h2 class="text-3xl font-bold text-white"><i class="fas fa-video mr-2"></i> Grabaciones de Clases</h2>
+                <p class="mt-2 text-white">
+                    En esta sección reposan las grabaciones de las clases virtuales. Aquí puedes revisar las sesiones
+                    anteriores, ver los temas tratados y acceder a los materiales complementarios.
+                </p>
+            </div>
+
+            <!-- Galería de grabaciones -->
+            <div class="w-full mt-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Card 1 -->
+                    <!-- <div
+                        class="bg-white p-4 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <iframe class="w-full h-40 rounded-lg" src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                            frameborder="0" allowfullscreen></iframe>
+                        <div class="mt-4">
+                            <h4 class="text-lg font-semibold text-[#662E9B]">Clase 1: Introducción</h4>
+                            <p class="mt-2 text-gray-700">
+                                En esta clase se abordaron los conceptos básicos del curso y se presentó el plan de
+                                estudios.
+                            </p>
+                            <p class="mt-2 text-sm text-gray-500">
+                                <i class="fas fa-calendar-alt mr-2"></i> Fecha: 10/10/2023
+                            </p>
+                        </div>
+                    </div>
+ -->
+                    <!-- Card 2 -->
+                   <!--  <div
+                        class="bg-white p-4 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <iframe class="w-full h-40 rounded-lg" src="https://www.youtube.com/embed/V74l_zS1x8E"
+                            frameborder="0" allowfullscreen></iframe>
+                        <div class="mt-4">
+                            <h4 class="text-lg font-semibold text-[#662E9B]">Clase 2: Fundamentos</h4>
+                            <p class="mt-2 text-gray-700">
+                                Se profundizó en los fundamentos teóricos y se resolvieron dudas comunes.
+                            </p>
+                            <p class="mt-2 text-sm text-gray-500">
+                                <i class="fas fa-calendar-alt mr-2"></i> Fecha: 15/10/2023
+                            </p>
+                        </div>
+                    </div> -->
+
+                    <!-- Card 3 -->
+                    <!-- <div
+                        class="bg-white p-4 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <iframe class="w-full h-40 rounded-lg" src="https://www.youtube.com/embed/yPYZpwSpKmA"
+                            frameborder="0" allowfullscreen></iframe>
+                        <div class="mt-4">
+                            <h4 class="text-lg font-semibold text-[#662E9B]">Clase 3: Ejercicios Prácticos</h4>
+                            <p class="mt-2 text-gray-700">
+                                Se realizaron ejercicios prácticos para aplicar los conceptos aprendidos.
+                            </p>
+                            <p class="mt-2 text-sm text-gray-500">
+                                <i class="fas fa-calendar-alt mr-2"></i> Fecha: 20/10/2023
+                            </p>
+                        </div>
+                    </div> -->
+
+                    <!-- Card 4 -->
+                    <!-- <div
+                        class="bg-white p-4 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300">
+                        <iframe class="w-full h-40 rounded-lg" src="https://www.youtube.com/embed/3tmd-ClpJxA"
+                            frameborder="0" allowfullscreen></iframe>
+                        <div class="mt-4">
+                            <h4 class="text-lg font-semibold text-[#662E9B]">Clase 4: Evaluación Parcial</h4>
+                            <p class="mt-2 text-gray-700">
+                                Se realizó una evaluación parcial para medir el progreso de los estudiantes.
+                            </p>
+                            <p class="mt-2 text-sm text-gray-500">
+                                <i class="fas fa-calendar-alt mr-2"></i> Fecha: 25/10/2023
+                            </p>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ########### SECCIÓN SCRIPTS ########### -->
+    <script type="text/javascript">
+        // Selecciona todos los botones y contenidos de las pestañas
+        const buttons = document.querySelectorAll(".tab-button");
+        const contents = document.querySelectorAll(".tab-content");
+
+        // Función para cambiar de pestaña
+        function changeTab(tabName) {
+            contents.forEach(content => {
+                content.classList.toggle("hidden", content.id !== `${tabName}-content`);
+            });
+
+            buttons.forEach(button => {
+                button.classList.remove("bg-[#F9C80E]", "text-black");
+                if (button.getAttribute("data-tab") === tabName) {
+                    button.classList.add("bg-[#F9C80E]", "text-black");
+                }
+            });
+        }
+
+        // Asigna eventos a los botones para cambiar de pestaña
+        buttons.forEach(button => {
+            button.addEventListener("click", function () {
+                changeTab(this.getAttribute("data-tab"));
+            });
+        });
+
+        // Asigna eventos a los acordeones para mostrar/ocultar contenido
+        document.querySelectorAll(".accordion-item").forEach(item => {
+            item.addEventListener("click", function () {
+                this.querySelector(".accordion-content").classList.toggle("hidden");
+            });
+        });
+
+        // Inicializa la pestaña "curso" como activa
+        changeTab("curso");
+    </script>
+</body>
+
+</html>
